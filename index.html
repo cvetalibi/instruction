@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Уход за срезанными цветами</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: 'Caveat', cursive;
+      line-height: 1.65;
+      color: #3a3a3a;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 48px 24px 70px;
+      background-color: #f9f4eb;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    .deco {
+      position: absolute;
+      opacity: 0.4;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .deco svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    h1, h2 {
+      font-family: 'Caveat', cursive;
+      color: #2c2c2c;
+      position: relative;
+      z-index: 1;
+    }
+
+    h1 {
+      font-size: 44px;
+      font-weight: 700;
+      text-align: center;
+      margin: 0 0 10px;
+      line-height: 1.15;
+    }
+
+    .logo {
+      display: block;
+      width: 125px;
+      height: auto;
+      margin: 0 auto 22px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .intro {
+      font-size: 22px;
+      text-align: center;
+      color: #555;
+      margin-bottom: 38px;
+      position: relative;
+      z-index: 1;
+      font-weight: 500;
+    }
+
+    h2 {
+      font-size: 28px;
+      font-weight: 600;
+      margin: 36px 0 8px;
+    }
+
+    p {
+      margin: 0 0 14px;
+      font-size: 21px;
+      position: relative;
+      z-index: 1;
+      font-weight: 400;
+    }
+
+    .ending {
+      margin-top: 54px;
+      padding-top: 30px;
+      border-top: 1px solid #e5d9c8;
+      text-align: center;
+      font-size: 21px;
+      color: #555;
+      position: relative;
+      z-index: 1;
+    }
+
+    .ending p { margin-bottom: 10px; }
+
+    @media (max-width: 500px) {
+      h1 { font-size: 36px; }
+      h2 { font-size: 25px; }
+      p, .intro, .ending { font-size: 19px; }
+      body { padding: 36px 18px 55px; }
+      .logo { width: 105px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Красивые мягкие линии -->
+
+  <div class="deco" style="top: 0; left: -60px; width: 200px; height: 300px;">
+    <svg viewBox="0 0 200 300" fill="none" stroke="#d4c6b0" stroke-width="1.8" stroke-linecap="round">
+      <path d="M20 20 Q80 60 40 120 Q10 180 70 220 Q120 250 60 280"/>
+      <path d="M50 10 Q100 50 70 110 Q40 170 90 210"/>
+      <path d="M90 40 Q140 90 100 150 Q70 200 120 240"/>
+    </svg>
+  </div>
+
+  <div class="deco" style="top: 40px; right: -70px; width: 180px; height: 280px;">
+    <svg viewBox="0 0 180 280" fill="none" stroke="#d4c6b0" stroke-width="1.7" stroke-linecap="round">
+      <path d="M160 30 Q100 70 140 130 Q170 180 110 220 Q60 250 130 270"/>
+      <path d="M140 10 Q90 60 120 120 Q150 170 90 210"/>
+      <path d="M100 50 Q50 100 90 160 Q120 200 70 240"/>
+    </svg>
+  </div>
+
+  <div class="deco" style="top: 320px; left: -50px; width: 160px; height: 250px;">
+    <svg viewBox="0 0 160 250" fill="none" stroke="#d4c6b0" stroke-width="1.6" stroke-linecap="round">
+      <path d="M30 20 Q90 70 50 140 Q20 190 80 230"/>
+      <path d="M60 5 Q110 60 70 130 Q40 180 100 220"/>
+      <path d="M100 40 Q140 90 110 160"/>
+    </svg>
+  </div>
+
+  <div class="deco" style="top: 380px; right: -55px; width: 150px; height: 240px;">
+    <svg viewBox="0 0 150 240" fill="none" stroke="#d4c6b0" stroke-width="1.6" stroke-linecap="round">
+      <path d="M130 20 Q70 60 110 120 Q140 170 80 210"/>
+      <path d="M110 5 Q60 55 100 115 Q130 165 70 200"/>
+      <path d="M80 40 Q40 90 70 150"/>
+    </svg>
+  </div>
+
+  <div class="deco" style="bottom: 80px; left: -40px; width: 170px; height: 200px;">
+    <svg viewBox="0 0 170 200" fill="none" stroke="#d4c6b0" stroke-width="1.7" stroke-linecap="round">
+      <path d="M20 180 Q70 120 40 60 Q20 20 80 10"/>
+      <path d="M50 190 Q100 130 70 70 Q50 30 110 15"/>
+      <path d="M90 170 Q130 110 100 50"/>
+    </svg>
+  </div>
+
+  <div class="deco" style="bottom: 20px; right: -30px; width: 140px; height: 180px;">
+    <svg viewBox="0 0 140 180" fill="none" stroke="#d4c6b0" stroke-width="1.6" stroke-linecap="round">
+      <path d="M120 160 Q70 110 100 50 Q120 15 60 10"/>
+      <path d="M100 170 Q50 120 80 60 Q100 25 40 20"/>
+      <path d="M70 150 Q30 100 60 40"/>
+    </svg>
+  </div>
+
+  <div class="deco" style="top: 200px; left: 10px; width: 80px; height: 120px; opacity: 0.3;">
+    <svg viewBox="0 0 80 120" fill="none" stroke="#d4c6b0" stroke-width="1.5" stroke-linecap="round">
+      <path d="M10 10 Q50 40 30 80 Q20 100 50 110"/>
+      <path d="M30 5 Q60 35 45 75"/>
+    </svg>
+  </div>
+
+  <div class="deco" style="top: 500px; right: 5px; width: 70px; height: 110px; opacity: 0.3;">
+    <svg viewBox="0 0 70 110" fill="none" stroke="#d4c6b0" stroke-width="1.5" stroke-linecap="round">
+      <path d="M60 10 Q20 40 40 80 Q50 100 20 105"/>
+      <path d="M45 5 Q15 35 30 75"/>
+    </svg>
+  </div>
+
+  <img src="logo.png" alt="Логотип" class="logo">
+
+  <h1>Уход за срезанными цветами</h1>
+
+  <p class="intro">Мы очень рады, что эти цветы теперь у вас.<br>
+  Хочется, чтобы они как можно дольше дарили вам улыбку и хорошее настроение.<br>
+  Вот несколько простых и тёплых советов.</p>
+
+  <h2>Дайте цветам немного привыкнуть</h2>
+  <p>После того как букет оказался дома, просто оставьте его на 5 минут в покое. Пусть цветы спокойно адаптируются к новой температуре — им так будет комфортнее.</p>
+
+  <h2>Обновите срез</h2>
+  <p>Аккуратно подрежьте стебли под углом 45°. Если в букете есть гортензия, расщепите нижнюю часть стебля на 4 части — так ей будет легче пить воду.</p>
+
+  <h2>Подготовьте чистую воду</h2>
+  <p>Налейте в вазу прохладную чистую воду. Для роз и гортензий лучше заполнить вазу полностью, для остальных цветов — примерно наполовину. Цветам очень важна свежая вода.</p>
+
+  <h2>Уберите лишние листья</h2>
+  <p>Снимите все листочки, которые окажутся ниже уровня воды. Так вода дольше останется чистой, а цветы будут чувствовать себя гораздо лучше.</p>
+
+  <h2>Добавьте питательный порошок</h2>
+  <p>Разведите содержимое пакетика со специальным средством в воде по инструкции на упаковке (обычно в 0,5–1 литре). Это настоящий витаминный коктейль, который подарит цветам силы и продлит их жизнь.</p>
+
+  <h2>Цветочки ждут вашего внимания</h2>
+  <p>Каждые 1–2 дня полностью обновляйте воду, промывайте вазу и слегка подрезайте кончики стеблей. Вовремя убирайте увядшие цветочки — так букет будет выглядеть свежо и радовать вас ещё дольше.</p>
+
+  <h2>Найдите для цветов уютное место</h2>
+  <p>Поставьте букет вдали от яркого солнца, батарей, сквозняков и фруктов. Цветам нравится спокойствие и небольшая прохлада.</p>
+
+  <h2>Если это композиция в губке</h2>
+  <p>Следите, чтобы флористическая губка всегда оставалась влажной. Цветы из неё вынимать не нужно — они уже уютно устроились.</p>
+
+  <div class="ending">
+    <p>Пусть эти цветы приносят вам только радость и тепло.</p>
+    <p>А если вдруг что-то будет непонятно или захочется спросить — мы всегда рядом.<br>
+    Звоните или пишите нам в мессенджеры:<br>
+    +7-910-160-06-09</p>
+  </div>
+
+</body>
+</html>
